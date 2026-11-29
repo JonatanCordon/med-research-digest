@@ -192,10 +192,7 @@ agent = agents.Agent(
         "something you actually read with open_url."
     ),
     tools=[build_feed_xml],
-    connectors=[
-        agents.connector("web_search", run_as="deployment"),
-        agents.connector("github_app", run_as="deployment"),
-    ],
+    connectors=[agents.connector("web_search"), agents.connector("github_app")],
 )
 
 if __name__ == "__main__":
